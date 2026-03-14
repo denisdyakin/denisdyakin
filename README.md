@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Denis 👋
 
-<!--
-**denisdyakin/denisdyakin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring)
 
-Here are some ideas to get you started:
+Senior Java Developer | 10+ years experience  
+Fintech • Telecom • High-load systems
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 About Me
+- Backend engineer with 10 years experience
+- Tech Lead experience
+- High-load systems up to 4000 RPS
+- Interested in AI / LLM / RAG systems
+
+## 🧰 Tech Stack
+Java • Spring Boot • Kafka • PostgreSQL • Docker • Kubernetes
+
+## 📱 My Projects
+- Mi-Baby – iOS e-commerce app
+- Geogram – live GPS map app
+
+## 🌐 Links
+LinkedIn  
+Portfolio  
+Website
+
+## 📊 GitHub Stats
